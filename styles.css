@@ -1,0 +1,188 @@
+/* Custom CSS untuk detail yang tidak dicover Bootstrap default */
+
+.hero-section {
+    height: 65vh;
+    background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                url('asset/slide1.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#mainHeader {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  z-index: 1050;
+  transition: all 0.4s ease-in-out;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+#mainHeader.scrolled {
+  top: 0;
+  width: 100%;
+  border-radius: 0;
+}
+
+/* Warna latar belakang sesuai gambar asli */
+.trail-bg {
+    background-color: #a67c52; /* Cokelat Terang */
+}
+
+.city-bg {
+    background-color: #7a6a9b; /* Ungu Keabuan */
+}
+
+/* Mengatur tinggi box fitur agar seragam */
+.feature-box {
+    min-height: 35vh;
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+/* Styling Nav Link Active */
+.navbar-nav .nav-link.active {
+    background-color: #3498db !important;
+}
+
+/* Memastikan gambar memenuhi kontainer pada mobile */
+@media (max-width: 768px) {
+    .feature-box {
+        flex-direction: row;
+    }
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Styling untuk Useful Tips */
+.useful-tips .card {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.useful-tips .card:hover {
+    transform: translateY(-5px);
+}
+
+/* Styling untuk Mostly Visited */
+.mostly-visited .nav-link {
+    font-size: 14px;
+    background: #f8f9fa;
+}
+
+.mostly-visited .nav-link.active {
+    background-color: transparent !important;
+    color: #0088cc !important;
+    font-weight: bold;
+}
+
+.mostly-visited .bg-primary {
+    background-color: #3498db !important;
+}
+
+.mostly-visited .row.shadow-sm {
+    border: 1px solid #eee;
+}
+
+/* Penyesuaian list di Infobox */
+.list-unstyled li i {
+    font-size: 10px;
+    vertical-align: middle;
+}
+
+/* History Section Styling */
+.history-section {
+    min-height: 80vh;
+    background: url('asset/slide4.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+}
+
+/* Gallery Styling */
+.gallery-item {
+    overflow: hidden;
+    aspect-ratio: 1 / 1; /* Membuat gambar kotak sempurna */
+}
+
+.gallery-item img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    cursor: pointer;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.1); /* Efek zoom saat hover */
+}
+
+/* Responsivitas untuk layar kecil */
+@media (max-width: 768px) {
+    .history-section {
+        min-height: 50vh;
+    }
+    .history-section h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Warna khusus footer gelap */
+.bg-dark-blue {
+    background-color: #3b4d5e; /* Warna biru abu-abu gelap sesuai gambar */
+}
+
+.bg-darker-blue {
+    background-color: #2d3b48; /* Warna copyright yang lebih gelap */
+}
+
+/* Icon Box Hover Effect */
+.icon-box {
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+.icon-box:hover {
+    background-color: #f8f9fa;
+}
+
+/* Mengatur ukuran gambar mini di footer */
+.footer-area img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+
+/* Styling archive list */
+.footer-area ul li {
+    color: #a0aec0;
+}
+
+.border-secondary {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Responsivitas untuk Icon Nav */
+@media (max-width: 576px) {
+    .icon-nav .row {
+        flex-wrap: wrap;
+    }
+    .icon-box {
+        flex: 0 0 50%;
+        border-bottom: 1px solid #dee2e6;
+    }
+}
